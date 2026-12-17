@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.tmp
+.sync_state.json
+views/
+START_HERE.md
